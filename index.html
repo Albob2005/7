@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The King for Web Design</title>
+    <meta
+      name="description"
+      content="The King for Web Design — a premium web design studio with modern glassmorphism visuals and standout digital experiences."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              slateblue: '#8b5cf6',
+              mist: '#f5f7fb',
+              ink: '#0f172a'
+            },
+            boxShadow: {
+              glow: '0 20px 80px -20px rgba(139, 92, 246, 0.45)'
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        font-family: Inter, 'Segoe UI', sans-serif;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: all 700ms ease-out;
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .typed-cursor {
+        display: inline-block;
+        width: 0.6rem;
+        height: 1.2rem;
+        margin-left: 0.2rem;
+        background: #8b5cf6;
+        animation: blink 0.8s infinite;
+        vertical-align: middle;
+      }
+
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </head>
+  <body class="bg-[radial-gradient(circle_at_top_left,_rgba(139,92,246,0.18),_transparent_35%),linear-gradient(135deg,_#050505_0%,_#111111_55%,_#1b1028_100%)] text-slate-200">
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+      <div class="absolute left-[-6rem] top-[-3rem] h-56 w-56 rounded-full bg-violet-600/30 blur-3xl"></div>
+      <div class="absolute right-[-4rem] top-24 h-72 w-72 rounded-full bg-fuchsia-600/25 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-purple-600/20 blur-3xl"></div>
+    </div>
+
+    <header class="sticky top-0 z-20 border-b border-violet-500/20 bg-black/70 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+        <a href="#home" class="text-lg font-semibold tracking-[0.24em] text-slate-100">THE KING</a>
+        <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
+          <a href="#projects" class="transition hover:text-violet-400">Projects</a>
+          <a href="#about" class="transition hover:text-violet-400">About</a>
+          <a href="#contact" class="transition hover:text-violet-400">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="mx-auto flex max-w-7xl flex-col gap-20 px-6 py-16 lg:px-8 lg:py-24">
+      <section class="reveal grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+        <div class="space-y-8">
+          <div class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-black/60 px-3 py-2 text-sm font-medium text-violet-300 shadow-sm backdrop-blur">
+            <span class="h-2.5 w-2.5 rounded-full bg-violet-400"></span>
+            Premium web design for ambitious brands
+          </div>
+          <div class="space-y-4">
+            <p class="text-lg text-slate-400">Welcome to</p>
+            <h1 class="text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
+              The King for Web Design
+            </h1>
+            <p class="text-xl font-medium text-violet-300">Belal Wahid</p>
+            <h2 class="text-2xl font-medium text-slate-300 sm:text-3xl">
+              We create <span id="typing-text" class="text-violet-400"></span><span class="typed-cursor"></span>
+            </h2>
+            <p class="max-w-2xl text-lg leading-8 text-slate-400">
+              We craft stunning websites with bold visuals, smooth performance, and a memorable user experience.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="#projects" class="rounded-full bg-violet-600 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-violet-500">View Projects</a>
+            <a href="#contact" class="rounded-full border border-violet-500/30 bg-black/60 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:-translate-y-0.5 hover:border-violet-400 hover:text-violet-300">Let’s Talk</a>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://wa.me/201044147246" target="_blank" rel="noreferrer" class="rounded-full border border-violet-500/20 bg-zinc-900/80 px-4 py-2 text-sm font-medium text-violet-300 transition hover:border-violet-400 hover:text-white">WhatsApp</a>
+            <a href="tel:+201044147246" class="rounded-full border border-violet-500/20 bg-zinc-900/80 px-4 py-2 text-sm font-medium text-violet-300 transition hover:border-violet-400 hover:text-white">Call</a>
+            <a href="https://www.instagram.com/eng.bwahid?igsh=MXJrMWF0cXBtdHgxNQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" class="rounded-full border border-violet-500/20 bg-zinc-900/80 px-4 py-2 text-sm font-medium text-violet-300 transition hover:border-violet-400 hover:text-white">Instagram</a>
+            <a href="https://www.facebook.com/share/1C2AgQi1Xb/?mibextid=wwXIfr" target="_blank" rel="noreferrer" class="rounded-full border border-violet-500/20 bg-zinc-900/80 px-4 py-2 text-sm font-medium text-violet-300 transition hover:border-violet-400 hover:text-white">Facebook</a>
+          </div>
+        </div>
+
+        <div class="rounded-[2rem] border border-violet-500/20 bg-black/70 p-6 shadow-glow backdrop-blur-xl">
+          <div class="rounded-[1.4rem] border border-violet-500/20 bg-gradient-to-br from-zinc-900 via-zinc-950 to-violet-950/80 p-6">
+            <div class="mb-6 flex items-center justify-between">
+              <div>
+                <p class="text-sm text-slate-400">Current Focus</p>
+                <p class="text-xl font-semibold text-white">High-End Websites</p>
+              </div>
+              <div class="rounded-full bg-violet-500/20 px-3 py-1 text-sm font-medium text-violet-300">2026</div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-violet-600 text-2xl font-semibold text-white">TK</div>
+              <div>
+                <p class="text-lg font-semibold text-white">Bold, elegant, and modern</p>
+                <p class="text-sm text-slate-400">Creating premium digital experiences that stand out.</p>
+              </div>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white/10 px-3 py-2 text-sm text-slate-300 shadow-sm">React</span>
+              <span class="rounded-full bg-white/10 px-3 py-2 text-sm text-slate-300 shadow-sm">Tailwind</span>
+              <span class="rounded-full bg-white/10 px-3 py-2 text-sm text-slate-300 shadow-sm">Web Design</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="reveal space-y-8">
+        <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-violet-400">Projects</p>
+            <h3 class="text-3xl font-semibold text-white">Selected work</h3>
+          </div>
+          <p class="max-w-xl text-slate-400">A curated collection of projects designed to feel polished, thoughtful, and conversion-ready.</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <article class="group overflow-hidden rounded-[1.5rem] border border-violet-500/20 bg-black/70 shadow-[0_10px_40px_-20px_rgba(15,23,42,0.3)] backdrop-blur transition duration-300 hover:-translate-y-2 hover:shadow-glow">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Luxury website design preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold text-white">King Studio</h4>
+              <p class="mt-2 text-sm leading-7 text-slate-400">A luxury brand website with immersive storytelling, elegant structure, and a premium visual rhythm.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-full bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-300">Web Design</span>
+                <span class="rounded-full bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-300">Motion</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-violet-500/20 bg-black/70 shadow-[0_10px_40px_-20px_rgba(15,23,42,0.3)] backdrop-blur transition duration-300 hover:-translate-y-2 hover:shadow-glow">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80" alt="Dashboard interface preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold text-white">Royal Dashboard</h4>
+              <p class="mt-2 text-sm leading-7 text-slate-400">A refined dashboard concept focused on clarity, speed, and a sophisticated interface experience.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-full bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-300">Dashboard</span>
+                <span class="rounded-full bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-300">UI UX</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-violet-500/20 bg-black/70 shadow-[0_10px_40px_-20px_rgba(15,23,42,0.3)] backdrop-blur transition duration-300 hover:-translate-y-2 hover:shadow-glow">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Modern content website preview" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold text-white">Imperial Pages</h4>
+              <p class="mt-2 text-sm leading-7 text-slate-400">A content-first experience designed to feel calm, contemporary, and highly usable on every screen.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-full bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-300">Content</span>
+                <span class="rounded-full bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-300">Frontend</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="reveal grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <div class="space-y-4">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-violet-400">About Us</p>
+          <h3 class="text-3xl font-semibold text-white">A bold, modern approach to digital experiences</h3>
+          <p class="text-lg leading-8 text-slate-400">We blend thoughtful design with clean code to create interfaces that look effortless, feel intuitive, and elevate every brand they represent.</p>
+        </div>
+
+        <div class="rounded-[1.5rem] border border-violet-500/20 bg-black/70 p-6 shadow-[0_10px_40px_-20px_rgba(15,23,42,0.3)] backdrop-blur">
+          <div class="relative border-l border-violet-500/20 pl-6">
+            <div class="absolute left-[-0.45rem] top-0 h-3 w-3 rounded-full bg-violet-400"></div>
+            <div class="pb-8">
+              <p class="text-sm font-semibold text-violet-300">2024 — Present</p>
+              <h4 class="mt-1 text-lg font-semibold text-white">Web Design Studio</h4>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Building refined landing pages and premium digital experiences for ambitious businesses.</p>
+            </div>
+            <div class="absolute left-[-0.45rem] top-[7.1rem] h-3 w-3 rounded-full bg-violet-400"></div>
+            <div class="pb-8">
+              <p class="text-sm font-semibold text-violet-300">2022 — 2024</p>
+              <h4 class="mt-1 text-lg font-semibold text-white">Visual Brand Direction</h4>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Shaping identity, presentation systems, and interaction patterns for standout online brands.</p>
+            </div>
+            <div class="absolute left-[-0.45rem] top-[14.7rem] h-3 w-3 rounded-full bg-violet-400"></div>
+            <div>
+              <p class="text-sm font-semibold text-violet-300">2020 — 2022</p>
+              <h4 class="mt-1 text-lg font-semibold text-white">Foundation in Modern Web</h4>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Developing the technical skills needed to build fast, elegant, and responsive websites.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="border-t border-violet-500/20 bg-black/70 backdrop-blur-xl">
+      <div class="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+        <div class="reveal rounded-[2rem] border border-violet-500/20 bg-gradient-to-br from-zinc-900 via-zinc-950 to-violet-950/80 p-8 shadow-[0_20px_80px_-30px_rgba(15,23,42,0.28)] lg:p-10">
+          <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+            <div class="space-y-4">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-violet-400">Contact</p>
+              <h3 class="text-3xl font-semibold text-white sm:text-4xl">Let’s create something truly unforgettable.</h3>
+              <p class="max-w-xl text-lg leading-8 text-slate-400">Interested in a polished website, thoughtful product design, or a bold digital experience? We would love to hear about it.</p>
+            </div>
+            <div class="space-y-5 rounded-[1.4rem] border border-violet-500/20 bg-black/60 p-6 shadow-sm">
+              <div class="flex items-center gap-3 rounded-2xl border border-violet-500/20 bg-zinc-900/70 p-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-full bg-violet-500/15 text-violet-300">☎</div>
+                <div>
+                  <p class="text-sm text-slate-400">Phone / WhatsApp</p>
+                  <a href="tel:+201044147246" class="font-semibold text-white">01044147246</a>
+                  <div class="font-semibold text-white">01100959510</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <a href="https://wa.me/201044147246" target="_blank" rel="noreferrer" class="flex h-11 w-11 items-center justify-center rounded-full border border-violet-500/20 bg-zinc-900 text-violet-300 transition hover:-translate-y-0.5 hover:border-violet-400 hover:text-white" aria-label="WhatsApp">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M17.6 6.4A8.2 8.2 0 0 0 4.6 14.8L3.5 20.5l5.8-1.5a8.2 8.2 0 1 0 8.3-12.6Zm-4.7 11.4a6.7 6.7 0 0 1-3.4-.9l-.2-.1-3.4.9.9-3.3-.2-.3a6.7 6.7 0 1 1 6.3 3.6Zm3.7-4.9c-.2-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.4.1-.1.2-.5.7-.6.8-.1.1-.2.1-.4.1a5.5 5.5 0 0 1-2.7-1.5c-.9-.8-1.5-1.9-1.6-3.1-.1-.3 0-.5.2-.7.1-.1.2-.2.4-.3.1 0 .2-.1.3-.1h.2c.1 0 .2 0 .3.2l.4.8c.1.2.2.4.1.5-.1.1-.1.2-.2.3-.1.1-.2.2-.2.3-.1.1.1.3.3.5.6.2.2.4.4.5.6.1.1.1.2.1.3 0 .1 0 .2-.1.3-.1.1-.2.2-.3.3-.1.1-.2.2-.3.3Z"/></svg>
+                </a>
+                <a href="tel:+201044147246" class="flex h-11 w-11 items-center justify-center rounded-full border border-violet-500/20 bg-zinc-900 text-violet-300 transition hover:-translate-y-0.5 hover:border-violet-400 hover:text-white" aria-label="Call">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M6.6 10.2a15.6 15.6 0 0 0 7.2 7.2l2.4-2.4a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.5.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4.2A1 1 0 0 1 4 3.2h2.6a1 1 0 0 1 1 1c0 1.2.2 2.4.6 3.5a1 1 0 0 1-.2 1l-2.4 2.4Z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/eng.bwahid?igsh=MXJrMWF0cXBtdHgxNQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" class="flex h-11 w-11 items-center justify-center rounded-full border border-violet-500/20 bg-zinc-900 text-violet-300 transition hover:-translate-y-0.5 hover:border-violet-400 hover:text-white" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm0 1.5A3 3 0 0 0 4.5 7.5v9a3 3 0 0 0 3 3h9a3 3 0 0 0 3-3v-9a3 3 0 0 0-3-3h-9Zm4.5 2.75a4.25 4.25 0 1 1 0 8.5 4.25 4.25 0 0 1 0-8.5Zm0 1.5a2.75 2.75 0 1 0 0 5.5 2.75 2.75 0 0 0 0-5.5Zm5.25-.9a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8Z" /></svg>
+                </a>
+                <a href="https://www.facebook.com/share/1C2AgQi1Xb/?mibextid=wwXIfr" target="_blank" rel="noreferrer" class="flex h-11 w-11 items-center justify-center rounded-full border border-violet-500/20 bg-zinc-900 text-violet-300 transition hover:-translate-y-0.5 hover:border-violet-400 hover:text-white" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V4.9c0-.8.2-1.4 1.4-1.4h1.5V1.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 4v2.2H8v2.9h2.3V21h3.2Z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const words = ['beautiful interfaces.', 'thoughtful products.', 'digital stories that feel alive.'];
+      const typingTarget = document.getElementById('typing-text');
+      let wordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+
+      const type = () => {
+        const currentWord = words[wordIndex];
+        typingTarget.textContent = currentWord.slice(0, charIndex);
+
+        if (!isDeleting && charIndex < currentWord.length) {
+          charIndex++;
+        } else if (isDeleting && charIndex > 0) {
+          charIndex--;
+        } else {
+          isDeleting = !isDeleting;
+          if (!isDeleting) {
+            wordIndex = (wordIndex + 1) % words.length;
+          }
+        }
+
+        const speed = isDeleting ? 60 : 95;
+        setTimeout(type, speed);
+      };
+
+      type();
+
+      const revealItems = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.16 });
+
+      revealItems.forEach((item) => observer.observe(item));
+    </script>
+  </body>
+</html>
